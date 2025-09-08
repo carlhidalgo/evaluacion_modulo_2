@@ -42,9 +42,6 @@ public class Principal {
                         System.out.print("RUN (<99.999.999): ");
                         int run = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "RUN", 1, 99999999);
                         
-                        System.out.print("RUT (<99.999.999): ");
-                        int rut = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "RUT", 1, 99999999);
-                        
                         System.out.print("Nombres (5-30): ");
                         String nombres = ValidadorEntrada.validarTexto(sc.nextLine(), "Nombres", 5, 30);
                         
@@ -69,7 +66,7 @@ public class Principal {
                         System.out.print("Edad (0-149): ");
                         int edad = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "Edad", 0, 149);
                         
-                        Cliente cliente = new Cliente(nombre, fechaNacimiento, run, rut, nombres, apellidos, telefono, afp, sistemaSalud, direccion, comuna, edad);
+                        Cliente cliente = new Cliente(nombre, fechaNacimiento, run, run, nombres, apellidos, telefono, afp, sistemaSalud, direccion, comuna, edad);
                         contenedor.almacenarCliente(cliente);
                         ValidadorEntrada.mostrarMensajeExito("Cliente almacenado correctamente.");
                         
