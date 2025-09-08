@@ -3,7 +3,6 @@ package modelo;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
-import java.util.InputMismatchException;
 
 /**
  * Utility class for input validation and error handling
