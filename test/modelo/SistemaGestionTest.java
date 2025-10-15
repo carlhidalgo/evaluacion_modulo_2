@@ -89,7 +89,7 @@ public class SistemaGestionTest {
         contenedor.listarUsuarios();
         
         String output = outputStream.toString();
-        assertTrue(output.contains("📋 Lista de Usuarios:"));
+        assertTrue(output.contains("Lista de Usuarios:"));
         assertTrue(output.contains("No hay usuarios registrados"));
     }
     
@@ -100,7 +100,7 @@ public class SistemaGestionTest {
         contenedor.listarCapacitaciones();
         
         String output = outputStream.toString();
-        assertTrue(output.contains("📚 Lista de Capacitaciones:"));
+        assertTrue(output.contains("Lista de Capacitaciones:"));
         assertTrue(output.contains("No hay capacitaciones registradas"));
     }
     

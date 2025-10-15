@@ -96,15 +96,15 @@ public class ValidadorEntrada {
     }
     
     public static void mostrarError(Exception e) {
-        System.out.println("\n⚠️  " + e.getMessage());
+        System.out.println("\n" + e.getMessage());
         System.out.println("Por favor, intente nuevamente con un valor válido.\n");
     }
     
     public static void mostrarMensajeExito(String mensaje) {
-        System.out.println("\n✅ " + mensaje + "\n");
+        System.out.println("\n" + mensaje + "\n");
     }
     
     public static void mostrarMensajeInfo(String mensaje) {
-        System.out.println("\nℹ️  " + mensaje + "\n");
+        System.out.println("\n" + mensaje + "\n");
     }
 }

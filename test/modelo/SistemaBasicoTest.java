@@ -170,7 +170,7 @@ public class SistemaBasicoTest {
             contenedor.almacenarCapacitacion(capacitacion);
             
             // El sistema debería funcionar sin errores
-            System.out.println("✅ Sistema funcionando correctamente");
+            System.out.println("Sistema funcionando correctamente");
         });
     }
 }

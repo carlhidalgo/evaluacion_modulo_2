@@ -1,44 +1,44 @@
-# 🏢 Sistema de Gestión de Asesorías - Prevención de Riesgos Laborales
+# Sistema de Gestión de Asesorías - Prevención de Riesgos Laborales
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com)
 [![Status](https://img.shields.io/badge/Status-Completado-brightgreen?style=for-the-badge)](https://github.com)
 [![Tests](https://img.shields.io/badge/Tests-8%2F8%20Pasando-success?style=for-the-badge)](https://github.com)
 
-## 📋 Descripción
+## Descripción
 
 Sistema completo de gestión para una consultora en prevención de riesgos laborales, desarrollado en Java con programación orientada a objetos. Permite administrar clientes, profesionales, administrativos, capacitaciones y actividades de prevención.
 
-## ✨ Características Principales
+## Características Principales
 
-- 🏗️ **Arquitectura POO**: Herencia, interfaces y polimorfismo
-- 🛡️ **Validaciones Robustas**: Sistema completo de validación de datos
-- 🧪 **Testing Completo**: 8 pruebas unitarias (100% exitosas)
-- 📱 **Interfaz Intuitiva**: Menú interactivo de consola
-- 🎯 **Cumplimiento Académico**: 100/100 puntos en evaluación
+- **Arquitectura POO**: Herencia, interfaces y polimorfismo
+- **Validaciones Robustas**: Sistema completo de validación de datos
+- **Testing Completo**: 8 pruebas unitarias (100% exitosas)
+- **Interfaz Intuitiva**: Menú interactivo de consola
+- **Cumplimiento Académico**: 100/100 puntos en evaluación
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
-### 👥 Gestión de Usuarios
-- ✅ Registro de Clientes (con validaciones específicas)
-- ✅ Registro de Profesionales (título y fecha de ingreso)
-- ✅ Registro de Administrativos (área y experiencia)
-- ✅ Listado por tipo de usuario
-- ✅ Eliminación por RUN
+### Gestión de Usuarios
+- Registro de Clientes (con validaciones específicas)
+- Registro de Profesionales (título y fecha de ingreso)
+- Registro de Administrativos (área y experiencia)
+- Listado por tipo de usuario
+- Eliminación por RUN
 
-### 📚 Gestión de Capacitaciones
-- ✅ Creación de capacitaciones con horarios
-- ✅ Validación de días y horas
-- ✅ Asociación con clientes por RUT
-- ✅ Listado completo de capacitaciones
+### Gestión de Capacitaciones
+- Creación de capacitaciones con horarios
+- Validación de días y horas
+- Asociación con clientes por RUT
+- Listado completo de capacitaciones
 
-### 🔧 Sistema de Validaciones
-- ✅ RUN/RUT chileno (formato y rangos)
-- ✅ Teléfonos móviles chilenos
-- ✅ Fechas y horarios
-- ✅ Sistemas de salud (Fonasa/Isapre)
-- ✅ Texto con longitudes específicas
+### Sistema de Validaciones
+- RUN/RUT chileno (formato y rangos)
+- Teléfonos móviles chilenos
+- Fechas y horarios
+- Sistemas de salud (Fonasa/Isapre)
+- Texto con longitudes específicas
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 src/modelo/
@@ -57,7 +57,7 @@ test/modelo/                # Tests adicionales con JUnit
 lib/                       # Librerías JUnit 5
 ```
 
-## 🧪 Sistema de Testing
+## Sistema de Testing
 
 El proyecto incluye un sistema completo de pruebas unitarias:
 
@@ -68,14 +68,14 @@ javac modelo/*.java
 java modelo.TestSistemaSimple
 ```
 
-**Resultados**: 8/8 tests pasando ✅
+**Resultados**: 8/8 tests pasando
 - Test de creación de usuarios
 - Test de funcionalidades del contenedor
 - Test de interface Asesoria
 - Test de validaciones
 - Test de integración completa
 
-## 🏃‍♂️ Cómo Ejecutar
+## Cómo Ejecutar
 
 ### Requisitos
 - Java 8 o superior
@@ -96,7 +96,7 @@ javac modelo/*.java
 java modelo.Principal
 ```
 
-## 📊 Menú Principal
+## Menú Principal
 
 ```
 === SISTEMA DE GESTIÓN DE ASESORÍAS ===
@@ -112,20 +112,20 @@ java modelo.Principal
 9. Salir
 ```
 
-## 🎯 Evaluación Académica
+## Evaluación Académica
 
 | Criterio | Puntos | Estado |
 |----------|--------|--------|
-| Herencia | 15/15 | ✅ Completo |
-| Interface Asesoria | 15/15 | ✅ Completo |
-| Clases Adicionales | 15/15 | ✅ Completo |
-| Clase Principal | 15/15 | ✅ Completo |
-| Compilación | 10/10 | ✅ Completo |
-| Manejo de Errores | 15/15 | ✅ Completo |
-| Pruebas Unitarias | 15/15 | ✅ Completo |
-| **TOTAL** | **100/100** | 🏆 **Excelente** |
+| Herencia | 15/15 | Completo |
+| Interface Asesoria | 15/15 | Completo |
+| Clases Adicionales | 15/15 | Completo |
+| Clase Principal | 15/15 | Completo |
+| Compilación | 10/10 | Completo |
+| Manejo de Errores | 15/15 | Completo |
+| Pruebas Unitarias | 15/15 | Completo |
+| **TOTAL** | **100/100** | **Excelente** |
 
-## 💡 Características Técnicas
+## Características Técnicas
 
 - **Paradigma**: Programación Orientada a Objetos
 - **Herencia**: Usuario → Cliente/Profesional/Administrativo
@@ -134,18 +134,18 @@ java modelo.Principal
 - **Encapsulamiento**: Getters/Setters y validaciones
 - **Manejo de Errores**: Try-catch con mensajes específicos
 
-## 👨‍💻 Autor
+## Autor
 
 **Carlos** - Estudiante Bootcamp UNAB
-- 📚 Módulo 2: Programación Orientada a Objetos
-- 🎓 Evaluación Final - Sistema de Gestión
+- Módulo 2: Programación Orientada a Objetos
+- Evaluación Final - Sistema de Gestión
 
-## 📝 Notas de Desarrollo
+## Notas de Desarrollo
 
 ### Mejoras Implementadas
 - Solicitud única de RUN (eliminada duplicación con RUT)
 - Validaciones específicas para datos chilenos
-- Mensajes de error con emojis para mejor UX
+- Mensajes de error para mejor UX
 - Sistema de testing robusto
 
 ### Lecciones Aprendidas
@@ -156,6 +156,4 @@ java modelo.Principal
 
 ---
 
-⭐ Si este proyecto te parece útil, ¡dale una estrella!
 
-📧 Para consultas académicas o colaboraciones, contacta al autor.

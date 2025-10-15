@@ -5,7 +5,7 @@ import java.util.Date;
 
 public class PruebaSistema {
     public static void main(String[] args) {
-        System.out.println("=== INICIANDO PRUEBAS DEL SISTEMA ===\n");
+        System.out.println("INICIANDO PRUEBAS DEL SISTEMA\n");
         
         Contenedor contenedor = new Contenedor();
         SimpleDateFormat formatter = new SimpleDateFormat("dd/MM/yyyy");
@@ -18,7 +18,7 @@ public class PruebaSistema {
                                         87654321, "Juan Carlos", "Perez Lopez", "+56912345678", 
                                         "AFP Capital", 1, "Av. Providencia 1234", "Providencia", 35);
             contenedor.almacenarCliente(cliente);
-            System.out.println("✓ Cliente creado exitosamente");
+            System.out.println("Cliente creado exitosamente");
             
             // Test 2: Crear y almacenar un profesional
             System.out.println("\nTest 2: Creando profesional...");
@@ -26,21 +26,21 @@ public class PruebaSistema {
             Profesional profesional = new Profesional("Maria Gonzalez Martinez", fechaNac, 
                                                      98765432, "Ingeniero en Prevención de Riesgos", fechaIng);
             contenedor.almacenarProfesional(profesional);
-            System.out.println("✓ Profesional creado exitosamente");
+            System.out.println("Profesional creado exitosamente");
             
             // Test 3: Crear y almacenar un administrativo
             System.out.println("\nTest 3: Creando administrativo...");
             Administrativo admin = new Administrativo("Carlos Ruiz Sanchez", fechaNac, 
                                                      11223344, "Recursos Humanos", "5 años en administración");
             contenedor.almacenarAdministrativo(admin);
-            System.out.println("✓ Administrativo creado exitosamente");
+            System.out.println("Administrativo creado exitosamente");
             
             // Test 4: Crear y almacenar una capacitación
             System.out.println("\nTest 4: Creando capacitación...");
             Capacitacion capacitacion = new Capacitacion(1001, 87654321, "lunes", "09:30", 
                                                         "Sala de Conferencias A", "120 minutos", 25);
             contenedor.almacenarCapacitacion(capacitacion);
-            System.out.println("✓ Capacitación creada exitosamente");
+            System.out.println("Capacitación creada exitosamente");
             
             // Test 5: Listar todos los usuarios
             System.out.println("\nTest 5: Listando todos los usuarios...");
@@ -75,7 +75,7 @@ public class PruebaSistema {
             boolean eliminado = contenedor.eliminarUsuarioPorRun(11223344);
             System.out.println("Usuario eliminado: " + eliminado);
             
-            System.out.println("\n=== TODAS LAS PRUEBAS COMPLETADAS EXITOSAMENTE ===");
+            System.out.println("\nTODAS LAS PRUEBAS COMPLETADAS EXITOSAMENTE");
             
         } catch (Exception e) {
             System.out.println("Error en las pruebas: " + e.getMessage());

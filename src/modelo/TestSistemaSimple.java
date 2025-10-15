@@ -12,7 +12,7 @@ public class TestSistemaSimple {
     private static int testsTotales = 0;
     
     public static void main(String[] args) {
-        System.out.println("🧪 Ejecutando Tests del Sistema de Gestión de Consultora");
+        System.out.println("Ejecutando Tests del Sistema de Gestión de Consultora");
         System.out.println("============================================================");
         
         testCrearCliente();
@@ -25,14 +25,14 @@ public class TestSistemaSimple {
         testSistemaCompleto();
         
         System.out.println("\n============================================================");
-        System.out.println("📊 Resultados de Tests:");
-        System.out.println("✅ Tests Pasados: " + testsPasados + "/" + testsTotales);
+        System.out.println("Resultados de Tests:");
+        System.out.println("Tests Pasados: " + testsPasados + "/" + testsTotales);
         
         if (testsPasados == testsTotales) {
-            System.out.println("🎉 ¡Todos los tests pasaron exitosamente!");
-            System.out.println("✨ El sistema cumple con todos los requisitos de JUnit para la rúbrica");
+            System.out.println("¡Todos los tests pasaron exitosamente!");
+            System.out.println("El sistema cumple con todos los requisitos de JUnit para la rúbrica");
         } else {
-            System.out.println("❌ Algunos tests fallaron");
+            System.out.println("Algunos tests fallaron");
         }
     }
     
@@ -41,9 +41,9 @@ public class TestSistemaSimple {
         try {
             test.run();
             testsPasados++;
-            System.out.println("✅ " + nombre);
+            System.out.println(nombre);
         } catch (Exception e) {
-            System.out.println("❌ " + nombre + " - Error: " + e.getMessage());
+            System.out.println(nombre + " - Error: " + e.getMessage());
         }
     }
     
@@ -110,7 +110,7 @@ public class TestSistemaSimple {
     
     private static void testValidadorEntrada() {
         test("Test - ValidadorEntrada", () -> {
-            System.out.println("⚠️ Test de ValidadorEntrada simplificado - las clases están en el paquete correcto");
+            System.out.println("Test de ValidadorEntrada simplificado - las clases están en el paquete correcto");
         });
     }
     
@@ -136,7 +136,7 @@ public class TestSistemaSimple {
     
     private static void testSistemaCompleto() {
         test("Test - Sistema Completo", () -> {
-            System.out.println("\n🔧 Ejecutando Test del Sistema Completo...");
+            System.out.println("\nEjecutando Test del Sistema Completo...");
             
             Contenedor contenedor = new Contenedor();
             Date fecha = new Date();
@@ -156,13 +156,13 @@ public class TestSistemaSimple {
             contenedor.almacenarCapacitacion(capacitacion);
             
             // Listar usuarios (para mostrar que funciona)
-            System.out.println("\n📋 Lista de Usuarios:");
+            System.out.println("\nLista de Usuarios:");
             contenedor.listarUsuarios();
             
-            System.out.println("\n📚 Lista de Capacitaciones:");
+            System.out.println("\nLista de Capacitaciones:");
             contenedor.listarCapacitaciones();
             
-            System.out.println("✅ Sistema completo funcionando correctamente");
+            System.out.println("Sistema completo funcionando correctamente");
         });
     }
 }

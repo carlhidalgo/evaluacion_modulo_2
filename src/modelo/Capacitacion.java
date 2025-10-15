@@ -41,11 +41,14 @@ public class Capacitacion {
     }
     public String getDia() { return dia; }
     public void setDia(String dia) {
-        String[] diasValidos = {"lunes","martes","miércoles","jueves","viernes","sábado","domingo"};
+        if (dia == null) throw new IllegalArgumentException("Día obligatorio");
+        // Normalize accents and whitespace to compare reliably
+        String normalized = removeAccents(dia.trim().toLowerCase());
+        String[] diasValidos = {"lunes","martes","miercoles","jueves","viernes","sabado","domingo"};
         boolean valido = false;
-        for (String d : diasValidos) if (d.equalsIgnoreCase(dia)) valido = true;
-        if (valido) this.dia = dia;
-        else throw new IllegalArgumentException("Día debe ser entre lunes y domingo");
+        for (String d : diasValidos) if (d.equalsIgnoreCase(normalized)) { valido = true; break; }
+        if (valido) this.dia = normalized;
+        else throw new IllegalArgumentException("Día debe ser entre lunes y domingo. Valor ingresado: '" + dia + "'");
     }
     public String getHora() { return hora; }
     public void setHora(String hora) {
@@ -78,5 +81,10 @@ public class Capacitacion {
     @Override
     public String toString() {
         return "Capacitacion{identificador=" + identificador + ", rutCliente=" + rutCliente + ", dia='" + dia + "', hora='" + hora + "', lugar='" + lugar + "', duracion='" + duracion + "', cantidadAsistentes=" + cantidadAsistentes + "}";
+    }
+
+    // Helper: remove common Spanish accents to allow flexible input
+    private String removeAccents(String input) {
+        return input.replace('á','a').replace('é','e').replace('í','i').replace('ó','o').replace('ú','u').replace('Á','A').replace('É','E').replace('Í','I').replace('Ó','O').replace('Ú','U').replace('ü','u').replace('Ü','U');
     }
 }

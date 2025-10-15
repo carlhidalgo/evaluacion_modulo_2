@@ -9,8 +9,8 @@ public class Principal {
         Scanner sc = new Scanner(System.in);
         boolean salir = false;
         while (!salir) {
-            System.out.println("\n=== SISTEMA DE GESTIÓN DE ASESORÍAS ===");
-            System.out.println("--- Menú Principal ---");
+            System.out.println("\nSISTEMA DE GESTIÓN DE ASESORÍAS");
+            System.out.println("Menú Principal");
             System.out.println("1. Almacenar Cliente");
             System.out.println("2. Almacenar Profesional");
             System.out.println("3. Almacenar Administrativo");
@@ -31,22 +31,21 @@ public class Principal {
             }
             switch (opcion) {
                 case 1:
-                    System.out.println("\n=== REGISTRO DE CLIENTE ===");
+                    System.out.println("\nREGISTRO DE CLIENTE");
                     try {
-                        System.out.print("Nombre (10-50): ");
-                        String nombre = ValidadorEntrada.validarTexto(sc.nextLine(), "Nombre", 10, 50);
-                        
-                        System.out.print("Fecha nacimiento (dd/MM/yyyy): ");
-                        Date fechaNacimiento = ValidadorEntrada.validarFecha(sc.nextLine(), "Fecha de nacimiento");
-                        
-                        System.out.print("RUN (<99.999.999): ");
-                        int run = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "RUN", 1, 99999999);
-                        
                         System.out.print("Nombres (5-30): ");
                         String nombres = ValidadorEntrada.validarTexto(sc.nextLine(), "Nombres", 5, 30);
-                        
+
                         System.out.print("Apellidos (5-30): ");
                         String apellidos = ValidadorEntrada.validarTexto(sc.nextLine(), "Apellidos", 5, 30);
+
+                        String nombreCompleto = nombres + " " + apellidos;
+
+                        System.out.print("Fecha nacimiento (dd/MM/yyyy): ");
+                        Date fechaNacimiento = ValidadorEntrada.validarFecha(sc.nextLine(), "Fecha de nacimiento");
+                         
+                        System.out.print("RUN (<99.999.999): ");
+                        int run = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "RUN", 1, 99999999);
                         
                         System.out.print("Teléfono: ");
                         String telefono = ValidadorEntrada.validarTelefono(sc.nextLine());
@@ -66,7 +65,7 @@ public class Principal {
                         System.out.print("Edad (0-149): ");
                         int edad = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "Edad", 0, 149);
                         
-                        Cliente cliente = new Cliente(nombre, fechaNacimiento, run, run, nombres, apellidos, telefono, afp, sistemaSalud, direccion, comuna, edad);
+                        Cliente cliente = new Cliente(nombreCompleto, fechaNacimiento, run, run, nombres, apellidos, telefono, afp, sistemaSalud, direccion, comuna, edad);
                         contenedor.almacenarCliente(cliente);
                         ValidadorEntrada.mostrarMensajeExito("Cliente almacenado correctamente.");
                         
@@ -79,7 +78,7 @@ public class Principal {
                     }
                     break;
                 case 2:
-                    System.out.println("\n=== REGISTRO DE PROFESIONAL ===");
+                    System.out.println("\nREGISTRO DE PROFESIONAL");
                     try {
                         System.out.print("Nombre (10-50): ");
                         String nombre = ValidadorEntrada.validarTexto(sc.nextLine(), "Nombre", 10, 50);
@@ -109,7 +108,7 @@ public class Principal {
                     }
                     break;
                 case 3:
-                    System.out.println("\n=== REGISTRO DE ADMINISTRATIVO ===");
+                    System.out.println("\nREGISTRO DE ADMINISTRATIVO");
                     try {
                         System.out.print("Nombre (10-50): ");
                         String nombre = ValidadorEntrada.validarTexto(sc.nextLine(), "Nombre", 10, 50);
@@ -139,7 +138,7 @@ public class Principal {
                     }
                     break;
                 case 4:
-                    System.out.println("\n=== REGISTRO DE CAPACITACIÓN ===");
+                    System.out.println("\nREGISTRO DE CAPACITACIÓN");
                     try {
                         System.out.print("Identificador: ");
                         int identificador = ValidadorEntrada.validarEntero(sc.nextLine(), "Identificador");
@@ -175,7 +174,7 @@ public class Principal {
                     }
                     break;
                 case 5:
-                    System.out.println("\n=== ELIMINAR USUARIO ===");
+                    System.out.println("\nELIMINAR USUARIO");
                     try {
                         System.out.print("RUN del usuario a eliminar: ");
                         int run = ValidadorEntrada.validarEnteroEnRango(sc.nextLine(), "RUN", 1, 99999999);
@@ -196,7 +195,7 @@ public class Principal {
                     }
                     break;
                 case 6:
-                    System.out.println("\n=== LISTADO DE TODOS LOS USUARIOS ===");
+                    System.out.println("\nLISTADO DE TODOS LOS USUARIOS");
                     try {
                         contenedor.listarUsuarios();
                     } catch (Exception e) {
@@ -204,7 +203,7 @@ public class Principal {
                     }
                     break;
                 case 7:
-                    System.out.println("\n=== LISTADO DE USUARIOS POR TIPO ===");
+                    System.out.println("\nLISTADO DE USUARIOS POR TIPO");
                     try {
                         System.out.print("Tipo de usuario (cliente/profesional/administrativo): ");
                         String tipo = sc.nextLine().trim().toLowerCase();
@@ -214,7 +213,7 @@ public class Principal {
                             break;
                         }
                         
-                        System.out.println("\n--- " + tipo.toUpperCase() + "S ---");
+                        System.out.println("\n" + tipo.toUpperCase() + "S");
                         contenedor.listarUsuariosPorTipo(tipo);
                         
                     } catch (Exception e) {
@@ -222,7 +221,7 @@ public class Principal {
                     }
                     break;
                 case 8:
-                    System.out.println("\n=== LISTADO DE CAPACITACIONES ===");
+                    System.out.println("\nLISTADO DE CAPACITACIONES");
                     try {
                         contenedor.listarCapacitaciones();
                     } catch (Exception e) {
@@ -231,7 +230,7 @@ public class Principal {
                     break;
                 case 9:
                     salir = true;
-                    ValidadorEntrada.mostrarMensajeInfo("Saliendo del sistema... ¡Hasta pronto!");
+                    ValidadorEntrada.mostrarMensajeInfo("Saliendo del sistema... Hasta pronto!");
                     break;
                 default:
                     ValidadorEntrada.mostrarError(new IllegalArgumentException("Opción incorrecta. Por favor seleccione un número del 1 al 9."));
