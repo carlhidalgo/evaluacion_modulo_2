@@ -83,11 +83,15 @@ java modelo.TestSistemaSimple
 
 ### Ejecución
 ```bash
-# Clonar el repositorio
-git clone https://github.com/TU_USUARIO/sistema-gestion-asesorias.git
+# Clonar el repositorio (opciones: SSH y HTTPS)
+# Opción SSH (recomendado si configuraste clave SSH en GitHub):
+# git clone git@github.com:carlhidalgo/evaluacion_modulo_2.git
 
-# Navegar al directorio
-cd sistema-gestion-asesorias/src
+# Opción HTTPS (si prefieres usar HTTPS/PAT):
+# git clone https://github.com/carlhidalgo/evaluacion_modulo_2.git
+
+# Navegar al directorio del proyecto
+cd evaluacion_modulo_2/src
 
 # Compilar
 javac modelo/*.java
@@ -155,5 +159,4 @@ java modelo.Principal
 - Desarrollo de interfaces de usuario intuitivas
 
 ---
-
 
